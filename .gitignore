@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+games.csv
+recommendations.csv
+games_metadata.json
+users.csv
